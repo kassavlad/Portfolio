@@ -8,7 +8,7 @@
 - [SC-VICTORIYA.RU](https://sc-victoriya.ru/)
 
 ## Контакты
-- Почта: [email](mailto:vkassalinskiy@gmail.com)
+- Почта: [vkassalinskiy@gmail.com](mailto:vkassalinskiy@gmail.com)
 
 
 ![Мое фото](157824.jpg)
